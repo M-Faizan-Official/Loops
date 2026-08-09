@@ -8,7 +8,7 @@ for(let i=0;i<5;i++){
 
 for(let i=0;i<5;i++){
     console.log("Hello WOrld", i)
-}
+} 
 
 // WHILE LOOPS
 
@@ -105,5 +105,37 @@ let eligibleAges = ages.filter((ag) => {
     }
 });
 
+console.log(ages);
 console.log(eligibleAges);
+
+
+
+// objects
+
+let student={
+    name:"Ali",
+    courses:["Maths", "English", "Urdu"],
+    age:20,
+    isGraduated:true,
+    carInfo: {
+        name: "Honda"
+    }
+}
+console.log(student);
+console.log(student.name);
+student.name = "Zeeshan";
+student.institute = "saylani";
+console.log(student.courses);
+console.log(student.carInfo.name);
+
+
+let car = {
+    name:"Honda",
+    color: "Black",
+    varient: 476,
+    import: 2004,
+
+}
+
+console.log(car);
 
